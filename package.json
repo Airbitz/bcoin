@@ -67,6 +67,7 @@
     "webpack-compat": "webpack --config webpack.compat.js",
     "webpack-node": "webpack --config webpack.node.js",
     "webpack-rn": "webpack --config webpack.rn.js",
+    "prepack": "npm run webpack-rn",
     "prepare": "npm run webpack-rn"
   }
 }
